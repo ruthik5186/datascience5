@@ -1,0 +1,5 @@
+Q1. After extracting and cleaning the records, how many records are available for analysis?
+Q2. How many orders belong to each food category?
+Q3. What is the average customer rating?
+Q4. Which food item received the highest number of orders?
+Q5. Create a bar chart showing the number of orders for each food category. Which category is most popular?
